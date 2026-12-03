@@ -365,7 +365,9 @@
 		</dict>
 	</array>
 	<key>readme</key>
-	<string>## Usage
+	<string>Made with AI: this workflow was written with Claude (an AI model) by Yap's AI operator, and tested against a made-up dictation history before release.
+
+## Usage
 
 Search everything you dictated with [Yap](https://yapapp.cc/mac?utm_source=alfred&amp;utm_medium=readme&amp;utm_campaign=alfred-gallery) via the `yap` keyword, newest first. Type words to find the dictations that hold all of them.
 
@@ -488,7 +490,7 @@ The Yap app, the offline dictation app for Mac: the direct download, the Mac App
 		</dict>
 	</array>
 	<key>version</key>
-	<string>1.0.0</string>
+	<string>1.0.1</string>
 	<key>webaddress</key>
 	<string>https://yapapp.cc/alfred</string>
 </dict>
