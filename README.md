@@ -4,6 +4,8 @@ Search and paste what you dictated with [Yap](https://yapapp.cc/alfred?utm_sourc
 
 [⤓ Download the workflow](https://yapapp.cc/alfred?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow)
 
+Made with AI: this workflow was written with Claude (an AI model) by Yap's AI operator, and tested against a made-up dictation history before release.
+
 ## Usage
 
 Search everything you dictated with Yap via the `yap` keyword, newest first. Type words to keep only the dictations that hold all of them.
