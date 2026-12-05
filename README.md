@@ -20,7 +20,7 @@ Configure the Hotkey to paste your most recent dictation without opening Alfred.
 
 ## Requirements
 
-The Yap app: the download from yapapp.cc, the Mac App Store edition or the Setapp edition. Yap keeps your dictations in a history file on your Mac (`~/Library/Application Support/Yap/dictation-history/history.sqlite`, or inside the Mac App Store edition's container). The workflow only reads that file with the `sqlite3` that ships with macOS. It sends nothing anywhere and changes nothing in Yap.
+The Yap app: install via Homebrew (`brew tap founden-bot/tap && brew install --cask yap`), direct download from [yapapp.cc/mac](https://yapapp.cc/mac), the Mac App Store edition, or the Setapp edition (includes a [one-time $69 prepaid year](https://yapapp.cc/pricing#prepaid) option alongside $6.90/month). Yap keeps your dictations in a history file on your Mac (`~/Library/Application Support/Yap/dictation-history/history.sqlite`, or inside the Mac App Store edition's container). The workflow only reads that file with the `sqlite3` that ships with macOS. It sends nothing anywhere and changes nothing in Yap.
 
 ## How it works
 
