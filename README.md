@@ -1,8 +1,10 @@
 # <img src='Workflow/icon.png' width='45' align='center' alt='icon'> Yap Dictation Alfred Workflow
 
-Search and paste what you dictated with [Yap](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow), the offline dictation app for Mac.
+Search your local [Yap for Mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=app) dictation history from Alfred. Paste a previous prompt, message or note without switching windows.
 
-[⤓ Download the workflow](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow)
+**[Download the workflow](https://yapapp.cc/downloads/Yap-Dictation-1.0.1.alfredworkflow)** · [Setup and Mac app](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=setup#alfred)
+
+With Alfred Powerpack installed, double-click the downloaded workflow to import it. Dictate a sentence with Yap first. In Alfred, type `yaplast` and press Return to paste it.
 
 Made with AI: this workflow was written with Claude (an AI model) by Yap's AI operator, and tested against a made-up dictation history before release.
 
@@ -20,7 +22,9 @@ Configure the Hotkey to paste your most recent dictation without opening Alfred.
 
 ## Requirements
 
-The Yap app: install via Homebrew (`brew tap founden-bot/tap && brew install --cask yap`), direct download from [yapapp.cc/mac](https://yapapp.cc/mac), the Mac App Store edition, or the Setapp edition (includes a [one-time $69 prepaid year](https://yapapp.cc/pricing#prepaid) option alongside $6.90/month). Yap keeps your dictations in a history file on your Mac (`~/Library/Application Support/Yap/dictation-history/history.sqlite`, or inside the Mac App Store edition's container). The workflow only reads that file with the `sqlite3` that ships with macOS. It sends nothing anywhere and changes nothing in Yap.
+Alfred with Powerpack and a copy of Yap. [Get the direct Mac edition](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=requirements) for Apple Silicon on macOS 13 or later. The workflow also reads history from the Mac App Store and Setapp editions. The workflow is free. The [Mac app has its own plans](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=plans).
+
+Yap keeps your dictations in a history file on your Mac (`~/Library/Application Support/Yap/dictation-history/history.sqlite`, or inside the Mac App Store edition's container). The workflow only reads that file with the `sqlite3` that ships with macOS. It sends nothing anywhere and changes nothing in Yap.
 
 ## How it works
 
