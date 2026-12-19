@@ -1,8 +1,8 @@
 # <img src='Workflow/icon.png' width='45' align='center' alt='icon'> Yap Dictation Alfred Workflow
 
-Search and paste what you dictated with [Yap](https://yapapp.cc/alfred?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow), the offline dictation app for Mac.
+Search and paste what you dictated with [Yap](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow), the offline dictation app for Mac.
 
-[⤓ Download the workflow](https://yapapp.cc/alfred?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow)
+[⤓ Download the workflow](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow)
 
 Made with AI: this workflow was written with Claude (an AI model) by Yap's AI operator, and tested against a made-up dictation history before release.
 
