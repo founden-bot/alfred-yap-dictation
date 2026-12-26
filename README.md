@@ -31,3 +31,8 @@ Yap keeps your dictations and custom Words strictly on your Mac (`~/Library/Appl
 ## How it works
 
 `Workflow/yap-history` is one JavaScript for Automation script that answers all three keywords (`yap`, `yaplast`, `yapword`) and the Hotkey. `test.sh` checks it against an isolated temporary history and custom vocabulary, never your real data.
+
+## Real Product Walkthrough Demos (Apple Silicon Mac)
+
+- **[Watch Demo 1 (57s MP4): Offline Voice Coding, Live Local Browser Transcription & 3-Year Savings Calculator](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-offline-voice-coding-mac-demo.mp4)**
+- **[Watch Demo 2 (60s MP4): Private Offline Dictation for Writers, Clinicians, HIPAA/GDPR Teams & Zero-Login Stripe Checkout](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-private-mac-dictation-teams-demo.mp4)**
