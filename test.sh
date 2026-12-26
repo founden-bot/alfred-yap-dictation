@@ -29,5 +29,21 @@ check "$(run $home last)" '["Second line with \"quotes\" café"]' "last"
 check "$(run $empty search '')" '["Yap is not on this Mac yet"]' "no Yap: search"
 check "$(run $empty last)" '["Yap has no dictations on this Mac yet"]' "no Yap: last"
 [[ -z "$(run $empty text)" ]] && print "ok  no Yap: text is empty"
-python3 -c "import json,sys; i=json.loads(sys.argv[1])['items'][0]; assert i['variables']=={'get_yap':'1'} and i['arg'].startswith('https://yapapp.cc/mac?')" "$(run $empty search '')" && print "ok  the Get Yap item carries get_yap for the Conditional"
+python3 -c "import json,sys; i=json.loads(sys.argv[1])['items'][0]; assert i['variables']=={'get_yap':'1'} and i['arg']=='https://yapapp.cc/from/alfred'" "$(run $empty search '')" && print "ok  the Get Yap item carries get_yap and /from/alfred for the Conditional"
+
+# Custom Words tests (atomic 0600 write, dedup, preserves declined, Script Filter add_word)
+cat > "$home/Library/Application Support/Yap/custom-words.json" <<'JSON'
+{"words":[{"word":"Parakeet","heard":["para keet"]}],"declined":[{"word":"Thorsten","heard":"Touristen"}]}
+JSON
+check "$(run $home words '')" '["Parakeet"]' "words lists existing custom words"
+check "$(run $home words 'SupabaseClient')" '["Add \"SupabaseClient\" to Yap Words"]' "words proposes adding new term"
+python3 -c "import json,sys; i=json.loads(sys.argv[1])['items'][0]; assert i['variables']=={'add_word':'1'} and i['arg']=='SupabaseClient'" "$(run $home words 'SupabaseClient')" && print "ok  words item carries add_word variable"
+out1="$(run $home addword 'SupabaseClient')"
+[[ "$out1" == 'Added "SupabaseClient" to Yap Words' ]] || { print -u2 "FAIL addword: $out1"; exit 1; }
+print "ok  addword adds new term"
+out2="$(run $home addword 'supabaseclient')"
+[[ "$out2" == '"supabaseclient" is already in Yap Words' ]] || { print -u2 "FAIL dedup: $out2"; exit 1; }
+print "ok  addword dedups case-insensitively"
+python3 -c "import json,os,stat,sys; p=sys.argv[1]; d=json.load(open(p)); assert [w['word'] for w in d['words']]==['Parakeet','SupabaseClient'], d; assert d['declined']==[{'word':'Thorsten','heard':'Touristen'}], d; assert (os.stat(p).st_mode & 0o777)==0o600, oct(os.stat(p).st_mode)" "$home/Library/Application Support/Yap/custom-words.json" && print "ok  custom-words.json preserves declined and keeps 0600 permissions"
+check "$(run $empty words 'Parakeet')" '["Yap is not on this Mac yet"]' "no Yap: words returns Get Yap"
 print "PASS"

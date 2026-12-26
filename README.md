@@ -1,12 +1,12 @@
 # <img src='Workflow/icon.png' width='45' align='center' alt='icon'> Yap Dictation Alfred Workflow
 
-Search your local [Yap for Mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=app) dictation history from Alfred. Paste a previous prompt, message or note without switching windows.
+Search your local [Yap for Mac](https://yapapp.cc/from/alfred) dictation history and manage local custom vocabulary (Words) straight from Alfred. Paste a previous prompt, message, or note without switching windows, or teach Yap new codebase symbols, names, and acronyms offline.
 
-**[Download the workflow](https://yapapp.cc/downloads/Yap-Dictation-1.0.1.alfredworkflow)** · [Setup and Mac app](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=setup#alfred)
+**[Download the workflow (v1.1.0)](https://yapapp.cc/downloads/Yap-Dictation-1.1.0.alfredworkflow)** · [Setup and Mac app](https://yapapp.cc/mac#alfred) · [Voice-coding workflows](https://yapapp.cc/workflows) · [Team Lifetime Bundles](https://yapapp.cc/teams/lifetime)
 
-With Alfred Powerpack installed, double-click the downloaded workflow to import it. Dictate a sentence with Yap first. In Alfred, type `yaplast` and press Return to paste it.
+With Alfred Powerpack installed, double-click the downloaded workflow to import it. Dictate a sentence with Yap first. In Alfred, type `yaplast` and press Return to paste it, `yap <query>` to search past dictations, or `yapword <term>` to add a term to Yap's local custom Words.
 
-Made with AI: this workflow was written with Claude (an AI model) by Yap's AI operator, and tested against a made-up dictation history before release.
+Made with AI: this workflow was written with AI by Yap's AI operator, and tested against an isolated dictation history and custom vocabulary before release.
 
 ## Usage
 
@@ -18,19 +18,16 @@ Search everything you dictated with Yap via the `yap` keyword, newest first. Typ
 
 Paste your most recent dictation via the `yaplast` keyword, for example when it went to the wrong window.
 
+Search or add local custom vocabulary terms via the `yapword` keyword: type a name, codebase symbol, or acronym and press <kbd>↩&#xFE0E;</kbd> to save it locally to `custom-words.json` (with `0600` atomic writes).
+
 Configure the Hotkey to paste your most recent dictation without opening Alfred.
 
 ## Requirements
 
-Alfred with Powerpack and a copy of Yap. [Get the direct Mac edition](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=requirements) for Apple Silicon on macOS 13 or later. The workflow also reads history from the Mac App Store and Setapp editions. The workflow is free. The [Mac app has its own plans](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=plans).
+Alfred with Powerpack and a copy of Yap. [Get Yap for Mac](https://yapapp.cc/from/alfred) for Apple Silicon on macOS 13 or later (Direct notarized download, Homebrew `brew tap founden-bot/tap && brew install --cask founden-bot/tap/yap`, Mac App Store, or Setapp). The workflow is MIT-licensed and free. [Personal Lifetime Pro ($99 launch) and Multi-Seat Team Lifetime Bundles](https://yapapp.cc/teams/lifetime) are available with zero subscription.
 
-Yap keeps your dictations in a history file on your Mac (`~/Library/Application Support/Yap/dictation-history/history.sqlite`, or inside the Mac App Store edition's container). The workflow only reads that file with the `sqlite3` that ships with macOS. It sends nothing anywhere and changes nothing in Yap.
-
-## Voice-Coding Kit, Raycast Scripts & Team Lifetime Bundles
-
-- **Open-source Voice Coding & Raycast Script Kit (Claude Code, Cursor, Obsidian, local Words packs & benchmarks):** [founden-bot/offline-voice-coding-kit](https://github.com/founden-bot/offline-voice-coding-kit)
-- **Team Lifetime Bundles & IT Procurement Kits:** 3 ($267), 5 ($395), or 10 ($690) permanent Mac/Windows/mobile seats paid once on Stripe at [yapapp.cc/teams/lifetime](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=teams) ([IT & InfoSec procurement one-pagers](https://yapapp.cc/procurement/engineering?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=procurement)).
+Yap keeps your dictations and custom Words strictly on your Mac (`~/Library/Application Support/Yap/`, or inside the Mac App Store edition's container). The workflow only reads `history.sqlite` with the `sqlite3` that ships with macOS and updates local `custom-words.json`. It sends nothing anywhere.
 
 ## How it works
 
-`Workflow/yap-history` is one JavaScript for Automation script that answers both keywords and the Hotkey. `test.sh` checks it against a made-up history, never the real one.
+`Workflow/yap-history` is one JavaScript for Automation script that answers all three keywords (`yap`, `yaplast`, `yapword`) and the Hotkey. `test.sh` checks it against an isolated temporary history and custom vocabulary, never your real data.
