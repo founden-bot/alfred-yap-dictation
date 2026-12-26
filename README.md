@@ -26,6 +26,11 @@ Alfred with Powerpack and a copy of Yap. [Get the direct Mac edition](https://ya
 
 Yap keeps your dictations in a history file on your Mac (`~/Library/Application Support/Yap/dictation-history/history.sqlite`, or inside the Mac App Store edition's container). The workflow only reads that file with the `sqlite3` that ships with macOS. It sends nothing anywhere and changes nothing in Yap.
 
+## Voice-Coding Kit, Raycast Scripts & Team Lifetime Bundles
+
+- **Open-source Voice Coding & Raycast Script Kit (Claude Code, Cursor, Obsidian, local Words packs & benchmarks):** [founden-bot/offline-voice-coding-kit](https://github.com/founden-bot/offline-voice-coding-kit)
+- **Team Lifetime Bundles & IT Procurement Kits:** 3 ($267), 5 ($395), or 10 ($690) permanent Mac/Windows/mobile seats paid once on Stripe at [yapapp.cc/teams/lifetime](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=teams) ([IT & InfoSec procurement one-pagers](https://yapapp.cc/procurement/engineering?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=procurement)).
+
 ## How it works
 
 `Workflow/yap-history` is one JavaScript for Automation script that answers both keywords and the Hotkey. `test.sh` checks it against a made-up history, never the real one.
