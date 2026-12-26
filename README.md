@@ -2,7 +2,7 @@
 
 Search your local [Yap for Mac](https://yapapp.cc/from/alfred) dictation history and manage local custom vocabulary (Words) straight from Alfred. Paste a previous prompt, message, or note without switching windows, or teach Yap new codebase symbols, names, and acronyms offline.
 
-**[Download the workflow (v1.1.0)](https://yapapp.cc/downloads/Yap-Dictation-1.1.0.alfredworkflow)** · [Setup and Mac app](https://yapapp.cc/mac#alfred) · [Voice-coding workflows](https://yapapp.cc/workflows) · [Team Lifetime Bundles](https://yapapp.cc/teams/lifetime)
+**[Download the workflow (v1.1.0)](https://yapapp.cc/downloads/Yap-Dictation-1.1.0.alfredworkflow)** · [Setup and Mac app](https://yapapp.cc/mac#alfred) · [Try Browser Demo](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=demo) · [3-Year Savings Calculator](https://yapapp.cc/calculator?profile=developers&utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=calculator) · [Voice-Coding Playbook](https://yapapp.cc/playbooks/claude-code-cursor-local-voice-coding?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=playbook) · [Own Lifetime ($99 once)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=alfred-workflow&utm_content=lifetime#prepaid) · [Team Lifetime](https://yapapp.cc/teams/lifetime)
 
 With Alfred Powerpack installed, double-click the downloaded workflow to import it. Dictate a sentence with Yap first. In Alfred, type `yaplast` and press Return to paste it, `yap <query>` to search past dictations, or `yapword <term>` to add a term to Yap's local custom Words.
 
